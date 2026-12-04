@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-04T04:57+09:00",
-  "ok": false,
-  "summary": "이상 매일하루영단어 (error: could not apply 283d17b... Publish the Seoul daily card), 매일하루일본어 (유튜브 로그인 갱신에 실패했습니다.)",
+  "checkedAt": "2026-12-04T19:13+09:00",
+  "ok": true,
+  "summary": "스케줄 모두 정상",
   "jobs": {
     "daily-english": {
       "id": "daily-english",
       "name": "매일하루영단어",
-      "ok": false,
-      "state": "bad",
-      "label": "이상",
-      "summary": "error: could not apply 283d17b... Publish the Seoul daily card",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/47174027949",
-      "at": "2026-12-03T18:44:12Z",
+      "ok": true,
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-04 14:32 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/47274428637",
+      "at": "2026-12-04T05:32:13Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,29 +23,29 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-04 03:30 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/47174193464",
-      "at": "2026-12-03T18:30:00Z"
+      "summary": "12-04 14:34 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/47274841499",
+      "at": "2026-12-04T05:34:54Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
       "name": "매일하루일본어",
-      "ok": false,
-      "state": "bad",
-      "label": "이상",
-      "summary": "유튜브 로그인 갱신에 실패했습니다.",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/47173497903",
-      "at": "2026-12-03T18:51:46Z"
+      "ok": true,
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-04 16:46 성공",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/47291736168",
+      "at": "2026-12-04T07:46:01Z"
     },
     "daily-house": {
       "id": "daily-house",
       "name": "데일리하우스",
       "ok": true,
-      "state": "wait",
-      "label": "대기",
-      "summary": "오늘 실행 아직 없음 · 마지막은 12-03 06:29",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/46974830015",
-      "at": "2026-12-02T21:29:30Z",
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-04 10:04 오늘 치 이미 발행 · 이후 실행은 생략",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/47240076347",
+      "at": "2026-12-04T01:04:54Z",
       "web": {
         "ok": true,
         "code": 200
