@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T04:46+09:00",
+  "checkedAt": "2026-12-09T13:43+09:00",
   "ok": true,
   "summary": "스케줄 모두 정상",
   "jobs": {
@@ -9,9 +9,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-09 00:57 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/48098984549",
-      "at": "2026-12-08T15:57:23Z",
+      "summary": "12-09 13:42 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/48230406380",
+      "at": "2026-12-09T04:42:54Z",
       "web": {
         "ok": true,
         "code": 200
@@ -21,11 +21,11 @@
       "id": "daily-english-ja",
       "name": "매일하루영단어 (일본인)",
       "ok": true,
-      "state": "ok",
-      "label": "정상",
-      "summary": "12-09 00:55 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/48099440577",
-      "at": "2026-12-08T15:55:52Z"
+      "state": "wait",
+      "label": "실행 중",
+      "summary": "12-09 13:43 돌아가는 중",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/48230660115",
+      "at": "2026-12-09T04:43:45Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -33,19 +33,19 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-09 01:24 성공",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/48098961979",
-      "at": "2026-12-08T16:24:11Z"
+      "summary": "12-09 13:42 성공",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/48230247161",
+      "at": "2026-12-09T04:42:05Z"
     },
     "daily-house": {
       "id": "daily-house",
       "name": "데일리하우스",
       "ok": true,
-      "state": "wait",
-      "label": "대기",
-      "summary": "오늘 실행 아직 없음 · 마지막은 12-08 19:52",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/48044171491",
-      "at": "2026-12-08T10:52:57Z",
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-09 07:24 성공",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/48175490495",
+      "at": "2026-12-08T22:24:32Z",
       "web": {
         "ok": true,
         "code": 200
