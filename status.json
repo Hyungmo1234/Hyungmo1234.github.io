@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-13T23:59+09:00",
-  "ok": true,
-  "summary": "스케줄 모두 정상",
+  "checkedAt": "2026-12-14T14:37+09:00",
+  "ok": false,
+  "summary": "이상 데일리하우스 (RuntimeError: instagram api: 1 An unknown error has occurred.)",
   "jobs": {
     "daily-english": {
       "id": "daily-english",
@@ -9,9 +9,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-13 22:47 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/49117375507",
-      "at": "2026-12-13T13:47:45Z",
+      "summary": "12-14 12:58 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/49208951671",
+      "at": "2026-12-14T03:58:42Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,9 +23,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-13 22:50 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/49117589441",
-      "at": "2026-12-13T13:50:03Z"
+      "summary": "12-14 13:01 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/49208947129",
+      "at": "2026-12-14T04:01:12Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -33,19 +33,19 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-13 22:51 성공",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/49117778628",
-      "at": "2026-12-13T13:51:53Z"
+      "summary": "12-14 12:57 성공",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/49208860532",
+      "at": "2026-12-14T03:57:51Z"
     },
     "daily-house": {
       "id": "daily-house",
       "name": "데일리하우스",
-      "ok": true,
-      "state": "ok",
-      "label": "정상",
-      "summary": "12-13 22:19 오늘 치 이미 발행 · 이후 실행은 생략",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/49114597183",
-      "at": "2026-12-13T13:19:54Z",
+      "ok": false,
+      "state": "bad",
+      "label": "이상",
+      "summary": "RuntimeError: instagram api: 1 An unknown error has occurred.",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/49216163290",
+      "at": "2026-12-14T05:03:14Z",
       "web": {
         "ok": true,
         "code": 200
