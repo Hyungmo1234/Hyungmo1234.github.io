@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T03:52+09:00",
+  "checkedAt": "2026-12-17T09:53+09:00",
   "ok": true,
   "summary": "스케줄 모두 정상",
   "jobs": {
@@ -7,11 +7,11 @@
       "id": "daily-english",
       "name": "매일하루영단어",
       "ok": true,
-      "state": "wait",
-      "label": "실행 중",
-      "summary": "12-17 03:52 돌아가는 중",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/49877275511",
-      "at": "2026-12-16T18:52:52Z",
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-17 08:15 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/49929360859",
+      "at": "2026-12-16T23:15:15Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,9 +23,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-17 00:39 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/49835314426",
-      "at": "2026-12-16T15:39:04Z"
+      "summary": "12-17 08:15 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/49929444203",
+      "at": "2026-12-16T23:15:30Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -33,19 +33,19 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-17 03:52 성공",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/49877008615",
-      "at": "2026-12-16T18:52:46Z"
+      "summary": "12-17 08:11 성공",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/49928825584",
+      "at": "2026-12-16T23:11:39Z"
     },
     "daily-house": {
       "id": "daily-house",
       "name": "데일리하우스",
       "ok": true,
-      "state": "wait",
-      "label": "대기",
-      "summary": "오늘 실행 아직 없음 · 마지막은 12-16 20:42",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/49788512818",
-      "at": "2026-12-16T11:42:59Z",
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-17 06:03 성공",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/49903547641",
+      "at": "2026-12-16T21:03:41Z",
       "web": {
         "ok": true,
         "code": 200
