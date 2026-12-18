@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T00:42+09:00",
+  "checkedAt": "2026-12-19T05:28+09:00",
   "ok": true,
   "summary": "스케줄 모두 정상",
   "jobs": {
@@ -9,9 +9,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-19 00:16 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50324352322",
-      "at": "2026-12-18T15:16:25Z",
+      "summary": "12-19 05:28 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50381702729",
+      "at": "2026-12-18T20:28:24Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,9 +23,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-19 00:19 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50324896425",
-      "at": "2026-12-18T15:19:28Z"
+      "summary": "12-19 02:52 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50354045648",
+      "at": "2026-12-18T17:52:36Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -33,19 +33,19 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-19 00:19 성공",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50324800015",
-      "at": "2026-12-18T15:19:06Z"
+      "summary": "12-19 05:28 성공",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50381671988",
+      "at": "2026-12-18T20:28:21Z"
     },
     "daily-house": {
       "id": "daily-house",
       "name": "데일리하우스",
       "ok": true,
-      "state": "wait",
-      "label": "대기",
-      "summary": "오늘 실행 아직 없음 · 마지막은 12-18 20:16",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/50283889004",
-      "at": "2026-12-18T11:16:20Z",
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-19 01:50 성공",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/50341832198",
+      "at": "2026-12-18T16:50:21Z",
       "web": {
         "ok": true,
         "code": 200
