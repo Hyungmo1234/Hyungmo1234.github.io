@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T05:28+09:00",
+  "checkedAt": "2026-12-19T08:52+09:00",
   "ok": true,
   "summary": "스케줄 모두 정상",
   "jobs": {
@@ -9,9 +9,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-19 05:28 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50381702729",
-      "at": "2026-12-18T20:28:24Z",
+      "summary": "12-19 08:51 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50413448271",
+      "at": "2026-12-18T23:51:14Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,9 +23,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-19 02:52 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50354045648",
-      "at": "2026-12-18T17:52:36Z"
+      "summary": "12-19 08:37 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50411686397",
+      "at": "2026-12-18T23:37:47Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -33,9 +33,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-19 05:28 성공",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50381671988",
-      "at": "2026-12-18T20:28:21Z"
+      "summary": "12-19 08:51 성공",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50413462475",
+      "at": "2026-12-18T23:51:09Z"
     },
     "daily-house": {
       "id": "daily-house",
@@ -43,9 +43,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-19 01:50 성공",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/50341832198",
-      "at": "2026-12-18T16:50:21Z",
+      "summary": "12-19 08:49 오늘 치 이미 발행 · 이후 실행은 생략",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/50413311547",
+      "at": "2026-12-18T23:49:53Z",
       "web": {
         "ok": true,
         "code": 200
