@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T07:57+09:00",
+  "checkedAt": "2026-12-20T10:50+09:00",
   "ok": true,
   "summary": "스케줄 모두 정상",
   "jobs": {
@@ -9,9 +9,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-20 07:57 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50550628688",
-      "at": "2026-12-19T22:57:10Z",
+      "summary": "12-20 08:23 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50553282914",
+      "at": "2026-12-19T23:23:21Z",
       "web": {
         "ok": true,
         "code": 200
@@ -21,11 +21,11 @@
       "id": "daily-english-ja",
       "name": "매일하루영단어 (일본인)",
       "ok": true,
-      "state": "wait",
-      "label": "실행 중",
-      "summary": "12-20 07:57 돌아가는 중",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50550759394",
-      "at": "2026-12-19T22:57:30Z"
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-20 08:28 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50553754218",
+      "at": "2026-12-19T23:28:26Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -33,9 +33,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-20 07:56 성공",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50550564137",
-      "at": "2026-12-19T22:56:47Z"
+      "summary": "12-20 08:24 성공",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50553382279",
+      "at": "2026-12-19T23:24:20Z"
     },
     "daily-house": {
       "id": "daily-house",
@@ -43,9 +43,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-20 00:56 성공",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/50507449955",
-      "at": "2026-12-19T15:56:03Z",
+      "summary": "12-20 08:53 오늘 치 이미 발행 · 이후 실행은 생략",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/50556182680",
+      "at": "2026-12-19T23:53:45Z",
       "web": {
         "ok": true,
         "code": 200
