@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T16:57+09:00",
+  "checkedAt": "2026-12-20T23:24+09:00",
   "ok": true,
   "summary": "스케줄 모두 정상",
   "jobs": {
@@ -7,11 +7,11 @@
       "id": "daily-english",
       "name": "매일하루영단어",
       "ok": true,
-      "state": "ok",
-      "label": "정상",
-      "summary": "12-20 14:34 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50586474781",
-      "at": "2026-12-20T05:34:21Z",
+      "state": "wait",
+      "label": "실행 중",
+      "summary": "12-20 23:24 돌아가는 중",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50637094099",
+      "at": "2026-12-20T14:24:41Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,9 +23,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-20 14:36 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50586690625",
-      "at": "2026-12-20T05:36:29Z"
+      "summary": "12-20 19:25 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50613095801",
+      "at": "2026-12-20T10:25:25Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -33,9 +33,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-20 14:38 성공",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50586847377",
-      "at": "2026-12-20T05:38:26Z"
+      "summary": "12-20 23:23 성공",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50636802731",
+      "at": "2026-12-20T14:23:11Z"
     },
     "daily-house": {
       "id": "daily-house",
@@ -43,9 +43,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-20 13:53 오늘 치 이미 발행 · 이후 실행은 생략",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/50582983516",
-      "at": "2026-12-20T04:53:12Z",
+      "summary": "12-20 19:46 오늘 치 이미 발행 · 이후 실행은 생략",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/50615167163",
+      "at": "2026-12-20T10:46:53Z",
       "web": {
         "ok": true,
         "code": 200
