@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-21T16:50+09:00",
-  "ok": true,
-  "summary": "스케줄 모두 정상",
+  "checkedAt": "2026-12-22T02:50+09:00",
+  "ok": false,
+  "summary": "이상 데일리하우스 (RuntimeError: instagram api: 24 The requested resource does not exist)",
   "jobs": {
     "daily-english": {
       "id": "daily-english",
       "name": "매일하루영단어",
       "ok": true,
-      "state": "ok",
-      "label": "정상",
-      "summary": "12-21 15:10 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50740576988",
-      "at": "2026-12-21T06:10:02Z",
+      "state": "wait",
+      "label": "실행 중",
+      "summary": "12-22 02:50 돌아가는 중",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50862370692",
+      "at": "2026-12-21T17:50:46Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,29 +23,29 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-21 15:14 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50741163748",
-      "at": "2026-12-21T06:14:33Z"
+      "summary": "12-21 21:21 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50799318453",
+      "at": "2026-12-21T12:21:45Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
       "name": "매일하루일본어",
       "ok": true,
-      "state": "ok",
-      "label": "정상",
-      "summary": "12-21 15:16 성공",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50741521993",
-      "at": "2026-12-21T06:16:31Z"
+      "state": "wait",
+      "label": "실행 중",
+      "summary": "12-22 02:49 돌아가는 중",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50862188004",
+      "at": "2026-12-21T17:49:59Z"
     },
     "daily-house": {
       "id": "daily-house",
       "name": "데일리하우스",
-      "ok": true,
-      "state": "ok",
-      "label": "정상",
-      "summary": "12-21 14:28 오늘 치 이미 발행 · 이후 실행은 생략",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/50735458459",
-      "at": "2026-12-21T05:28:31Z",
+      "ok": false,
+      "state": "bad",
+      "label": "이상",
+      "summary": "RuntimeError: instagram api: 24 The requested resource does not exist",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/50828876438",
+      "at": "2026-12-21T15:05:09Z",
       "web": {
         "ok": true,
         "code": 200
