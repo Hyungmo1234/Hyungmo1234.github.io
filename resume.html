@@ -81,6 +81,8 @@
       <h3 class="sub">그 외</h3>
       <ul class="skills">
         <li>FastAPI</li>
+        <li>Streamlit</li>
+        <li>SQLite</li>
         <li>Next.js</li>
         <li>Tailwind CSS</li>
         <li>Vite</li>
@@ -230,13 +232,28 @@
           </p>
         </li>
         <li>
+          <h3>SMART 기반 HDD 이상 탐지 · 고장 예측 (현대 AI 인사이트 캠퍼스 4조)</h3>
+          <p>일별 SMART 값으로 하드디스크의 7일 이내 고장 여부를 예측하고, 실시간 설비 수집과 관제 화면까지 연결한 프로젝트입니다.</p>
+          <ul class="bullets">
+            <li>Backblaze Drive Stats 2024 Q3 Toshiba 전체 839만 행(94,149대, 고장 364건)에서 빈 열 128개를 제거해 69열로 정제하고, 대시보드 샘플(435,263행·5,053대)을 Streamlit Cloud에 배포</li>
+            <li>양성 약 0.64% 극불균형에 맞춰 PR-AUC·재현율로 평가하고, serial_number 단위 GroupShuffleSplit으로 드라이브 간 데이터 누수를 방지</li>
+            <li>7일 차분·ever-nonzero 파생을 만들어 비지도(고립 숲·PCA·KMeans·롤링 Z)와 지도(Random Forest·XGBoost·HistGradientBoosting·로지스틱)를 리더보드로 비교</li>
+            <li>시설 PC smartctl 에이전트(Windows 숨은 작업·로컬 JSONL 버퍼) → 중앙 PC FastAPI·SQLite 수집 서버 → Streamlit 설비 모니터링·다크 관제 보기(30초 자동 갱신) 구축, pytest 38개 작성</li>
+          </ul>
+          <p class="stackline">Python · Streamlit · scikit-learn · XGBoost · FastAPI · SQLite · pytest</p>
+          <p class="links">
+            <a href="https://team4-anomaly-detection.streamlit.app/" target="_blank" rel="noopener">대시보드</a>
+            <a href="https://github.com/Hyungmo1234/team4-anomaly-detection" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </li>
+        <li>
           <h3>데일리하우스 · 부동산 뉴스 자동 브리핑</h3>
           <p>매일 아침 부동산 뉴스를 모아 거르고, 묶고, 요약해 웹과 인스타그램에 자동 발행합니다.</p>
           <ul class="bullets">
             <li>네이버 뉴스 7개 키워드 수집 → 규칙 기반 관련성 점수·카테고리 분류 → 제목 바이그램 Jaccard·SequenceMatcher로 1차 중복 제거 → LLM 사건 클러스터링으로 같은 사건 병합</li>
             <li>관련성·여러 매체 보도·주요 매체 가중으로 랭킹한 뒤 OpenAI로 요약·중요도 산정, Jinja2 정적 페이지와 Pillow 인스타 카드 생성</li>
-            <li>2026.10.27부터 48회 연속 매일 발행(48일 모두 인스타그램 게시 확인). 원문 7,897건 중 1,345건만 선별(약 83% 제거). 워크플로 실행 188회 중 187회 성공</li>
-            <li>선별한 기사 1,345건을 카테고리별로 집계해 매매·시세 23.5%, 분양·청약 19.9%, 정책·규제 17.1% 순임을 확인하고 프로필 README에 차트로 정리</li>
+            <li>2026.10.27부터 56회 연속 매일 발행(56일 모두 인스타그램 게시 확인). 원문 9,252건 중 1,561건만 선별(약 83.1% 제거). 워크플로 실행 220회 중 217회 성공</li>
+            <li>선별한 기사 1,561건을 카테고리별로 집계해 매매·시세 23.9%, 분양·청약 19.4%, 정책·규제 16.6% 순임을 확인하고 프로필 README와 프로젝트 모음에 차트로 정리</li>
             <li>GitHub Actions 일정 실행 + 당일 발행 여부를 먼저 확인하는 게이트로 재시도해도 중복 발행되지 않게 설계</li>
           </ul>
           <p class="links">
@@ -252,7 +269,7 @@
             <li>FastAPI 백엔드 + Vite PWA 프론트를 Docker로 묶어 Fly.io에 배포. 카드 생성·사전·발음 API와 미리 만든 카드 풀</li>
             <li>GitHub Actions가 서울 시각 하루 6슬롯(+슬롯마다 30분 뒤 재시도)으로 숏츠를 렌더링·업로드. 슬롯은 cron이 아니라 현재 시각과 발행 기록으로 골라, 늦게 실행돼도 밀린 슬롯만 채우고 이미 올린 슬롯은 건너뜀</li>
             <li>LLM이 만든 카드는 Pydantic 스키마(단어/숙어 형태·길이·날짜·종류)와 중복 표현 검사를 통과해야 저장하고, 글꼴 글리프 검사 → ffmpeg 렌더링 → YouTube Data API 업로드 → 발행 기록 커밋 순으로 처리</li>
-            <li>한 코드베이스에서 언어별 카드·채널을 분기해 일본인용 영단어 채널까지 확장. 한국어 카드 발행 5분 뒤 일본어로 번역해 별도 채널에 발행. 발행 기록 영어 226건·일본인용 161건·일본어 220건(2026-12-14)</li>
+            <li>한 코드베이스에서 언어별 카드·채널을 분기해 일본인용 영단어 채널까지 확장. 한국어 카드 발행 5분 뒤 일본어로 번역해 별도 채널에 발행. 발행 기록 영어 268건·일본인용 204건·일본어 261건(2026-12-21)</li>
             <li>카드 검증·발행 슬롯 선택·일정·후리가나 등을 pytest로 검증(영어 저장소 53개, 일본어 45개 통과)</li>
           </ul>
           <p class="links">
@@ -282,7 +299,7 @@
         </li>
         <li>
           <h3>파이썬·AI 공부 기록</h3>
-          <p>파이썬 기초부터 NumPy·통계·전처리·머신러닝까지 날짜 폴더로 쌓고, Windows 작업 스케줄러가 전날 작업을 모아 일일 노트를 쓰고 자동 push합니다. AICE 모의고사(학생성적 예측)도 여기서 풀었습니다.</p>
+          <p>파이썬 기초부터 NumPy·통계·전처리·머신러닝까지 날짜 폴더로 쌓고, Windows 작업 스케줄러가 전날 작업을 모아 일일 노트를 쓰고 자동 push합니다. AICE 모의고사 1~20회 풀이와 산업 IoT 설비 이상 탐지 협업 템플릿(industrial-iot-anomaly)도 함께 정리했습니다.</p>
           <p class="links">
             <a href="https://github.com/Hyungmo1234/261015python" target="_blank" rel="noopener">GitHub</a>
           </p>

@@ -25,7 +25,7 @@ jobs:
       - name: Stage site files
         run: |
           mkdir _site
-          cp index.html projects.json README.md resume.html site.css admin.js admin-setup.html _site/
+          cp index.html projects.json README.md resume.html site.css admin.js admin-setup.html house-categories.svg _site/
           if [ -f status.json ]; then cp status.json _site/; fi
           if [ -f admin.config.json ]; then cp admin.config.json _site/; fi
           touch _site/.nojekyll
