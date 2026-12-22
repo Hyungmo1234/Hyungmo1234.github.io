@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T02:50+09:00",
+  "checkedAt": "2026-12-22T09:25+09:00",
   "ok": false,
   "summary": "이상 데일리하우스 (RuntimeError: instagram api: 24 The requested resource does not exist)",
   "jobs": {
@@ -7,11 +7,11 @@
       "id": "daily-english",
       "name": "매일하루영단어",
       "ok": true,
-      "state": "wait",
-      "label": "실행 중",
-      "summary": "12-22 02:50 돌아가는 중",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50862370692",
-      "at": "2026-12-21T17:50:46Z",
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-22 08:15 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50922881649",
+      "at": "2026-12-21T23:15:04Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,19 +23,19 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-21 21:21 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50799318453",
-      "at": "2026-12-21T12:21:45Z"
+      "summary": "12-22 08:15 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50922933128",
+      "at": "2026-12-21T23:15:20Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
       "name": "매일하루일본어",
       "ok": true,
-      "state": "wait",
-      "label": "실행 중",
-      "summary": "12-22 02:49 돌아가는 중",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50862188004",
-      "at": "2026-12-21T17:49:59Z"
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-22 08:13 성공",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50922518067",
+      "at": "2026-12-21T23:13:03Z"
     },
     "daily-house": {
       "id": "daily-house",
