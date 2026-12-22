@@ -1,41 +1,37 @@
 {
-  "checkedAt": "2026-12-22T15:59+09:00",
-  "ok": true,
-  "summary": "스케줄 모두 정상",
+  "checkedAt": "2026-12-22T23:56+09:00",
+  "ok": false,
+  "summary": "이상 매일하루영단어 (could not find any workflows named daily-short), 매일하루영단어 (일본인) (could not find any workflows named daily-ja), 매일하루일본어 (could not find any workflows named daily-short)",
   "jobs": {
     "daily-english": {
       "id": "daily-english",
       "name": "매일하루영단어",
-      "ok": true,
-      "state": "ok",
-      "label": "정상",
-      "summary": "12-22 15:59 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50995382960",
-      "at": "2026-12-22T06:59:08Z",
-      "web": {
-        "ok": true,
-        "code": 200
-      }
+      "ok": false,
+      "state": "wait",
+      "label": "미확인",
+      "summary": "could not find any workflows named daily-short",
+      "url": "",
+      "at": null
     },
     "daily-english-ja": {
       "id": "daily-english-ja",
       "name": "매일하루영단어 (일본인)",
-      "ok": true,
-      "state": "ok",
-      "label": "정상",
-      "summary": "12-22 15:59 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50995535110",
-      "at": "2026-12-22T06:59:58Z"
+      "ok": false,
+      "state": "wait",
+      "label": "미확인",
+      "summary": "could not find any workflows named daily-ja",
+      "url": "",
+      "at": null
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
       "name": "매일하루일본어",
-      "ok": true,
+      "ok": false,
       "state": "wait",
-      "label": "실행 중",
-      "summary": "12-22 16:00 돌아가는 중",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50995638604",
-      "at": "2026-12-22T07:00:00Z"
+      "label": "미확인",
+      "summary": "could not find any workflows named daily-short",
+      "url": "",
+      "at": null
     },
     "daily-house": {
       "id": "daily-house",
