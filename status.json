@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-24T00:44+09:00",
+  "checkedAt": "2026-12-24T06:16+09:00",
   "ok": false,
-  "summary": "이상 매일하루영단어 (마지막 성공 12-22 15:59 · 이후 슬롯이 안 보임), 매일하루영단어 (일본인) (마지막 성공 12-22 15:59 · 이후 슬롯이 안 보임), 매일하루일본어 (마지막 성공 12-22 16:00 · 이후 슬롯이 안 보임)",
+  "summary": "이상 매일하루영단어 (run failed run_id=run-bceca89d-67df-4136-9cd6-be2d830f9c18 status=error), 매일하루일본어 (run failed run_id=run-ad1b3348-8717-4710-b9ca-7eba0af18027 status=error)",
   "jobs": {
     "daily-english": {
       "id": "daily-english",
       "name": "매일하루영단어",
       "ok": false,
-      "state": "wait",
-      "label": "지연",
-      "summary": "마지막 성공 12-22 15:59 · 이후 슬롯이 안 보임",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50995382960",
-      "at": "2026-12-22T06:59:08Z",
+      "state": "bad",
+      "label": "이상",
+      "summary": "run failed run_id=run-bceca89d-67df-4136-9cd6-be2d830f9c18 status=error",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51416449256",
+      "at": "2026-12-23T19:16:14Z",
       "web": {
         "ok": true,
         "code": 200
@@ -20,32 +20,32 @@
     "daily-english-ja": {
       "id": "daily-english-ja",
       "name": "매일하루영단어 (일본인)",
-      "ok": false,
-      "state": "wait",
-      "label": "지연",
-      "summary": "마지막 성공 12-22 15:59 · 이후 슬롯이 안 보임",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/50995535110",
-      "at": "2026-12-22T06:59:58Z"
+      "ok": true,
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-24 04:18 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51416842971",
+      "at": "2026-12-23T19:18:37Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
       "name": "매일하루일본어",
       "ok": false,
-      "state": "wait",
-      "label": "지연",
-      "summary": "마지막 성공 12-22 16:00 · 이후 슬롯이 안 보임",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/50995638604",
-      "at": "2026-12-22T07:00:51Z"
+      "state": "bad",
+      "label": "이상",
+      "summary": "run failed run_id=run-ad1b3348-8717-4710-b9ca-7eba0af18027 status=error",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/51416615040",
+      "at": "2026-12-23T19:16:59Z"
     },
     "daily-house": {
       "id": "daily-house",
       "name": "데일리하우스",
       "ok": true,
-      "state": "wait",
-      "label": "대기",
-      "summary": "오늘 실행 아직 없음 · 마지막은 12-23 22:39",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/51346074565",
-      "at": "2026-12-23T13:39:22Z",
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-24 04:59 성공",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/51424479192",
+      "at": "2026-12-23T19:59:42Z",
       "web": {
         "ok": true,
         "code": 200
