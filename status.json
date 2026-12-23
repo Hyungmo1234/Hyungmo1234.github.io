@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-23T10:16+09:00",
+  "checkedAt": "2026-12-23T16:48+09:00",
   "ok": false,
-  "summary": "이상 매일하루영단어 (could not find any workflows named daily-short), 매일하루영단어 (일본인) (could not find any workflows named daily-ja), 매일하루일본어 (could not find any workflows named daily-short), 데일리하우스 (RuntimeError: instagram api: 24 The requested resour",
+  "summary": "이상 매일하루영단어 (could not find any workflows named daily-short), 매일하루영단어 (일본인) (could not find any workflows named daily-ja), 매일하루일본어 (could not find any workflows named daily-short)",
   "jobs": {
     "daily-english": {
       "id": "daily-english",
@@ -36,12 +36,12 @@
     "daily-house": {
       "id": "daily-house",
       "name": "데일리하우스",
-      "ok": false,
-      "state": "bad",
-      "label": "이상",
-      "summary": "RuntimeError: instagram api: 24 The requested resource does not exist",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/51210224078",
-      "at": "2026-12-23T00:41:35Z",
+      "ok": true,
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-23 14:54 오늘 치 이미 발행 · 이후 실행은 생략",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/51260517462",
+      "at": "2026-12-23T05:54:29Z",
       "web": {
         "ok": true,
         "code": 200
