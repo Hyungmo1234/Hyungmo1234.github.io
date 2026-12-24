@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T17:44+09:00",
+  "checkedAt": "2026-12-25T01:24+09:00",
   "ok": true,
   "summary": "스케줄 모두 정상",
   "jobs": {
@@ -9,9 +9,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-24 15:49 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51529836177",
-      "at": "2026-12-24T06:49:26Z",
+      "summary": "12-25 00:55 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51619284847",
+      "at": "2026-12-24T15:55:54Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,9 +23,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-24 15:57 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51531043405",
-      "at": "2026-12-24T06:57:56Z"
+      "summary": "12-25 00:55 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51619314384",
+      "at": "2026-12-24T15:55:47Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -33,19 +33,19 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-24 15:51 성공",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/51530116662",
-      "at": "2026-12-24T06:51:00Z"
+      "summary": "12-25 00:53 성공",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/51618993819",
+      "at": "2026-12-24T15:53:46Z"
     },
     "daily-house": {
       "id": "daily-house",
       "name": "데일리하우스",
       "ok": true,
-      "state": "ok",
-      "label": "정상",
-      "summary": "12-24 14:58 오늘 치 이미 발행 · 이후 실행은 생략",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/51522175218",
-      "at": "2026-12-24T05:58:05Z",
+      "state": "wait",
+      "label": "대기",
+      "summary": "오늘 실행 아직 없음 · 마지막은 12-24 22:44",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/51597460658",
+      "at": "2026-12-24T13:44:50Z",
       "web": {
         "ok": true,
         "code": 200
