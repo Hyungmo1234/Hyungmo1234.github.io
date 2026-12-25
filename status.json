@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T01:29+09:00",
+  "checkedAt": "2026-12-26T06:33+09:00",
   "ok": false,
   "summary": "이상 매일하루일본어 (유튜브 로그인 갱신에 실패했습니다.)",
   "jobs": {
@@ -9,9 +9,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-26 00:57 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51810705940",
-      "at": "2026-12-25T15:57:55Z",
+      "summary": "12-26 06:18 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51849305070",
+      "at": "2026-12-25T21:18:19Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,9 +23,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-26 00:58 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51810780691",
-      "at": "2026-12-25T15:58:34Z"
+      "summary": "12-26 06:17 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51849262274",
+      "at": "2026-12-25T21:17:39Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -34,18 +34,18 @@
       "state": "bad",
       "label": "이상",
       "summary": "유튜브 로그인 갱신에 실패했습니다.",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/51810628241",
-      "at": "2026-12-25T15:57:46Z"
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/51851004354",
+      "at": "2026-12-25T21:33:02Z"
     },
     "daily-house": {
       "id": "daily-house",
       "name": "데일리하우스",
       "ok": true,
-      "state": "wait",
-      "label": "대기",
-      "summary": "오늘 실행 아직 없음 · 마지막은 12-25 22:38",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/51793594137",
-      "at": "2026-12-25T13:38:25Z",
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-26 04:51 성공",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/51838782228",
+      "at": "2026-12-25T19:51:01Z",
       "web": {
         "ok": true,
         "code": 200
