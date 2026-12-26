@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-27T04:40+09:00",
-  "ok": false,
-  "summary": "이상 매일하루영단어 (error: could not apply 71e535f... Publish the Seoul daily card), 매일하루일본어 (유튜브 로그인 갱신에 실패했습니다.)",
+  "checkedAt": "2026-12-27T08:36+09:00",
+  "ok": true,
+  "summary": "스케줄 모두 정상",
   "jobs": {
     "daily-english": {
       "id": "daily-english",
       "name": "매일하루영단어",
-      "ok": false,
-      "state": "bad",
-      "label": "이상",
-      "summary": "error: could not apply 71e535f... Publish the Seoul daily card",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51985150617",
-      "at": "2026-12-26T17:52:10Z",
+      "ok": true,
+      "state": "ok",
+      "label": "정상",
+      "summary": "12-27 08:32 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52025311041",
+      "at": "2026-12-26T23:32:10Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,19 +23,19 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-27 02:50 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/51985197834",
-      "at": "2026-12-26T17:50:36Z"
+      "summary": "12-27 05:30 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52004342511",
+      "at": "2026-12-26T20:30:29Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
       "name": "매일하루일본어",
-      "ok": false,
-      "state": "bad",
-      "label": "이상",
-      "summary": "유튜브 로그인 갱신에 실패했습니다.",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/51985177365",
-      "at": "2026-12-26T17:50:59Z"
+      "ok": true,
+      "state": "wait",
+      "label": "실행 중",
+      "summary": "12-27 08:37 돌아가는 중",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/52025924664",
+      "at": "2026-12-26T23:37:01Z"
     },
     "daily-house": {
       "id": "daily-house",
