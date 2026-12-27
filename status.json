@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T19:06+09:00",
+  "checkedAt": "2026-12-28T01:56+09:00",
   "ok": false,
   "summary": "이상 매일하루일본어 (유튜브 로그인 갱신에 실패했습니다.)",
   "jobs": {
@@ -9,9 +9,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-27 15:23 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52068288397",
-      "at": "2026-12-27T06:23:31Z",
+      "summary": "12-28 00:38 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52131375086",
+      "at": "2026-12-27T15:38:18Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,9 +23,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-27 15:35 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52069637535",
-      "at": "2026-12-27T06:35:45Z"
+      "summary": "12-28 00:38 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52131475429",
+      "at": "2026-12-27T15:38:58Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -34,18 +34,18 @@
       "state": "bad",
       "label": "이상",
       "summary": "유튜브 로그인 갱신에 실패했습니다.",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/52068307725",
-      "at": "2026-12-27T06:23:35Z"
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/52131214342",
+      "at": "2026-12-27T15:37:12Z"
     },
     "daily-house": {
       "id": "daily-house",
       "name": "데일리하우스",
       "ok": true,
-      "state": "ok",
-      "label": "정상",
-      "summary": "12-27 14:37 오늘 치 이미 발행 · 이후 실행은 생략",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/52063763589",
-      "at": "2026-12-27T05:37:30Z",
+      "state": "wait",
+      "label": "대기",
+      "summary": "오늘 실행 아직 없음 · 마지막은 12-27 22:06",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/52112972999",
+      "at": "2026-12-27T13:06:25Z",
       "web": {
         "ok": true,
         "code": 200
