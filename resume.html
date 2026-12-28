@@ -61,7 +61,7 @@
       <ul class="core">
         <li><strong>웹 시스템 개발·운영 8년</strong> — 2019년부터 Java·Spring 기반 웹과 마이데이터 API 솔루션을 개발했고, 2021년부터 행정안전부·문화체육관광부·경찰청·서울시 등 공공기관 시스템의 개발·고도화·유지보수를 맡고 있습니다. 2025년부터는 PL·PM으로 프로젝트에서 중간관리자, 관리자 업무를 맡고 있습니다.</li>
         <li><strong>데이터 파이프라인 설계</strong> — 공공 API 5종 이상을 RAW → CLEAN → PostgreSQL로 정제·적재하는 ETL을 직접 설계해, 서울·경기 아파트 매매 실거래 362만 건을 쌓았습니다(Prophecy).</li>
-        <li><strong>머신러닝 모델링·검증</strong> — 시간 분할 검증으로 기준선(직전 중위가 유지)과 RF·XGBoost·LightGBM을 비교하고, 피처를 한 번에 하나씩 넣어 효과를 확인합니다. 12개월 예측 MAE를 기준선 대비 38% 줄였습니다.</li>
+        <li><strong>머신러닝 모델링·검증</strong> — 시간 분할 검증으로 기준선(직전 중위가 유지)과 RF·XGBoost·LightGBM을 비교하고, 피처를 한 번에 하나씩 넣어 효과를 확인합니다. 12개월 예측 MAE를 기준선 대비 38% 줄였습니다. HDD 이상 탐지에서는 검증 기간(2026 Q2)에서 임계값을 고정해 다음 분기(2026 Q3)에 적용하고, 전체 자연비율 데이터로 PR-AUC·드라이브 재현율·오탐률을 함께 봅니다.</li>
         <li><strong>자동화·운영</strong> — GitHub Actions 스케줄로 뉴스 브리핑·유튜브 숏츠·인스타그램을 매일 자동 발행하고, 실행 상태를 30분마다 모아 이 사이트에 표시합니다. 예약 실행이 늦거나 빠져도 발행 기록 기준으로 밀린 회차만 채우고, LLM 출력은 스키마 검증을 통과해야 내보내 중복·오류 발행을 막습니다.</li>
         <li><strong>AI를 도구로 쓰는 개발 방식</strong> — Cursor·LLM으로 먼저 끝까지 만들고, 결과물을 코드와 배경지식으로 다시 해부해 기록합니다.</li>
       </ul>
@@ -97,6 +97,7 @@
         <li>GitHub Actions</li>
         <li>PWA</li>
         <li>Fly.io</li>
+        <li>Render</li>
         <li>Whisper</li>
         <li>Cursor SDK</li>
         <li>React</li>
@@ -235,12 +236,13 @@
           <h3>SMART 기반 HDD 이상 탐지 · 고장 예측 (현대 AI 인사이트 캠퍼스 4조)</h3>
           <p>일별 SMART 값으로 하드디스크의 7일 이내 고장 여부를 예측하고, 실시간 설비 수집과 관제 화면까지 연결한 프로젝트입니다.</p>
           <ul class="bullets">
-            <li>Backblaze Drive Stats 2024 Q3 Toshiba 전체 839만 행(94,149대, 고장 364건)에서 빈 열 128개를 제거해 69열로 정제하고, 대시보드 샘플(435,263행·5,053대)을 Streamlit Cloud에 배포</li>
-            <li>양성 약 0.64% 극불균형에 맞춰 PR-AUC·재현율로 평가하고, serial_number 단위 GroupShuffleSplit으로 드라이브 간 데이터 누수를 방지</li>
-            <li>7일 차분·ever-nonzero 파생을 만들어 비지도(고립 숲·PCA·KMeans·롤링 Z)와 지도(Random Forest·XGBoost·HistGradientBoosting·로지스틱)를 리더보드로 비교</li>
-            <li>시설 PC smartctl 에이전트(Windows 숨은 작업·로컬 JSONL 버퍼) → 중앙 PC FastAPI·SQLite 수집 서버 → Streamlit 설비 모니터링·다크 관제 보기(30초 자동 갱신) 구축, pytest 38개 작성</li>
+            <li>Backblaze Drive Stats 2024 Q3 Toshiba 전체 839만 행(94,149대, 고장 364건)에서 빈 열 128개를 제거해 69열로 정제하고, 양성 약 0.64% 극불균형에 맞춰 정확도 대신 PR-AUC·재현율로 평가</li>
+            <li>HGST·Western Digital·Toshiba 6개 분기 전체 자연비율(샘플링 제거, float32 스트리밍·memmap으로 15GB 메모리에서 실행)로 30일 내 고장 모델을 학습. 7일·14일 변화량과 Isolation Forest 이상 점수를 피처로 더해 HGST PR-AUC를 단일 Random Forest 0.0471에서 HistGB 0.0934로 약 2배 개선</li>
+            <li>임계값은 2026 Q2 검증에서 목표 드라이브 재현율로 고정한 뒤 2026 Q3에 적용. HGST 최종 모델은 주의 단계 드라이브 재현율 89.94%(143/159)·고위험 82.39%(131/159), 평균 리드타임 약 19~21일. 저장 모델을 다시 불러 원본 혼동행렬과 일치함을 검증</li>
+            <li>실무 관제 대시보드(관제 화면·실시간 모니터링)를 만들고 수집 서버를 Render에 배포해 Streamlit Cloud에서 원격 수집 데이터를 읽도록 연결. 보고마다 제조사별 모델·규칙 점수를 계산해 15초 기록을 SQLite에 쌓고 하루 단위로 확정, SMART IQR 임계값 이탈 항목을 디스크별로 표시</li>
+            <li>시설 PC smartctl 에이전트·재생·가상 장비 → 수집 서버 → 관제 화면 흐름을 포함해 pytest 165개 통과(2026-12-28), 커밋 92회</li>
           </ul>
-          <p class="stackline">Python · Streamlit · scikit-learn · XGBoost · FastAPI · SQLite · pytest</p>
+          <p class="stackline">Python · Streamlit · scikit-learn · XGBoost · HistGradientBoosting · FastAPI · SQLite · Render · pytest</p>
           <p class="links">
             <a href="https://team4-anomaly-detection.streamlit.app/" target="_blank" rel="noopener">대시보드</a>
             <a href="https://github.com/Hyungmo1234/team4-anomaly-detection" target="_blank" rel="noopener">GitHub</a>
@@ -252,8 +254,8 @@
           <ul class="bullets">
             <li>네이버 뉴스 7개 키워드 수집 → 규칙 기반 관련성 점수·카테고리 분류 → 제목 바이그램 Jaccard·SequenceMatcher로 1차 중복 제거 → LLM 사건 클러스터링으로 같은 사건 병합</li>
             <li>관련성·여러 매체 보도·주요 매체 가중으로 랭킹한 뒤 OpenAI로 요약·중요도 산정, Jinja2 정적 페이지와 Pillow 인스타 카드 생성</li>
-            <li>2026.10.27부터 56회 연속 매일 발행(56일 모두 인스타그램 게시 확인). 원문 9,252건 중 1,561건만 선별(약 83.1% 제거). 워크플로 실행 220회 중 217회 성공</li>
-            <li>선별한 기사 1,561건을 카테고리별로 집계해 매매·시세 23.9%, 분양·청약 19.4%, 정책·규제 16.6% 순임을 확인하고 프로필 README와 프로젝트 모음에 차트로 정리</li>
+            <li>2026.10.27부터 63일 연속 매일 페이지 발행(12-27까지 62일은 인스타그램 게시 확인). 원문 10,426건 중 1,749건만 선별(약 83.2% 제거). 워크플로 실행 252회 중 247회 성공</li>
+            <li>선별한 기사 1,749건을 카테고리별로 집계해 매매·시세 24.1%, 분양·청약 19.0%, 정책·규제 16.8% 순임을 확인하고 프로필 README와 프로젝트 모음에 차트로 정리</li>
             <li>GitHub Actions 일정 실행 + 당일 발행 여부를 먼저 확인하는 게이트로 재시도해도 중복 발행되지 않게 설계</li>
           </ul>
           <p class="links">
@@ -269,7 +271,7 @@
             <li>FastAPI 백엔드 + Vite PWA 프론트를 Docker로 묶어 Fly.io에 배포. 카드 생성·사전·발음 API와 미리 만든 카드 풀</li>
             <li>GitHub Actions가 서울 시각 하루 6슬롯(+슬롯마다 30분 뒤 재시도)으로 숏츠를 렌더링·업로드. 슬롯은 cron이 아니라 현재 시각과 발행 기록으로 골라, 늦게 실행돼도 밀린 슬롯만 채우고 이미 올린 슬롯은 건너뜀</li>
             <li>LLM이 만든 카드는 Pydantic 스키마(단어/숙어 형태·길이·날짜·종류)와 중복 표현 검사를 통과해야 저장하고, 글꼴 글리프 검사 → ffmpeg 렌더링 → YouTube Data API 업로드 → 발행 기록 커밋 순으로 처리</li>
-            <li>한 코드베이스에서 언어별 카드·채널을 분기해 일본인용 영단어 채널까지 확장. 한국어 카드 발행 5분 뒤 일본어로 번역해 별도 채널에 발행. 발행 기록 영어 268건·일본인용 204건·일본어 261건(2026-12-21)</li>
+            <li>한 코드베이스에서 언어별 카드·채널을 분기해 일본인용 영단어 채널까지 확장. 한국어 카드 발행 5분 뒤 일본어로 번역해 별도 채널에 발행. 발행 기록 영어 301건·일본인용 235건·일본어 277건(2026-12-28)</li>
             <li>카드 검증·발행 슬롯 선택·일정·후리가나 등을 pytest로 검증(영어 저장소 53개, 일본어 45개 통과)</li>
           </ul>
           <p class="links">
