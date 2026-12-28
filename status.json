@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T06:24+09:00",
+  "checkedAt": "2026-12-28T10:39+09:00",
   "ok": false,
   "summary": "이상 매일하루일본어 (유튜브 로그인 갱신에 실패했습니다.), 데일리하우스 (RuntimeError: instagram api: 190 Error validating access token: Session has expired on Saturday, 26-Dec-26 23:40:16 PST.)",
   "jobs": {
@@ -9,9 +9,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-28 05:59 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52170562087",
-      "at": "2026-12-27T20:59:33Z",
+      "summary": "12-28 09:15 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52193329058",
+      "at": "2026-12-28T00:15:04Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,9 +23,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-28 06:03 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52170987688",
-      "at": "2026-12-27T21:03:34Z"
+      "summary": "12-28 10:36 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52203277222",
+      "at": "2026-12-28T01:36:38Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -34,8 +34,8 @@
       "state": "bad",
       "label": "이상",
       "summary": "유튜브 로그인 갱신에 실패했습니다.",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/52170401660",
-      "at": "2026-12-27T20:58:46Z"
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/52192849648",
+      "at": "2026-12-28T00:11:24Z"
     },
     "daily-house": {
       "id": "daily-house",
@@ -44,8 +44,8 @@
       "state": "bad",
       "label": "이상",
       "summary": "RuntimeError: instagram api: 190 Error validating access token: Session has expired on Saturday, 26-Dec-26 23:40:16 PST.",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/52152392294",
-      "at": "2026-12-27T18:30:46Z",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/52200097207",
+      "at": "2026-12-28T01:10:57Z",
       "web": {
         "ok": true,
         "code": 200
