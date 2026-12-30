@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-31T01:29+09:00",
+  "checkedAt": "2026-12-31T07:26+09:00",
   "ok": false,
-  "summary": "이상 매일하루일본어 (run failed run_id=run-1721c5d7-fe37-40f0-81a8-1293ed3cc6b1 status=error), 데일리하우스 (RuntimeError: instagram api: 190 Error validating access token: Session has expired on Saturday, 26-Dec-26 23:40:16 PST.)",
+  "summary": "이상 매일하루영단어 (run failed run_id=run-3aff86b6-0ca7-42b0-9adb-26567afddd65 status=error), 매일하루일본어 (run failed run_id=run-ca4aa2ff-c14d-481e-a131-c53c83434e2d status=error), 데일리하우스 (RuntimeError: instagram api: 190 Error validating access token:",
   "jobs": {
     "daily-english": {
       "id": "daily-english",
       "name": "매일하루영단어",
-      "ok": true,
-      "state": "wait",
-      "label": "실행 중",
-      "summary": "12-31 01:29 돌아가는 중",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52791929220",
-      "at": "2026-12-30T16:29:13Z",
+      "ok": false,
+      "state": "bad",
+      "label": "이상",
+      "summary": "run failed run_id=run-3aff86b6-0ca7-42b0-9adb-26567afddd65 status=error",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52848574149",
+      "at": "2026-12-30T22:00:47Z",
       "web": {
         "ok": true,
         "code": 200
@@ -23,9 +23,9 @@
       "ok": true,
       "state": "ok",
       "label": "정상",
-      "summary": "12-31 01:10 성공",
-      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52787218111",
-      "at": "2026-12-30T16:10:51Z"
+      "summary": "12-31 07:00 성공",
+      "url": "https://github.com/Hyungmo1234/daily-english/actions/runs/52848574378",
+      "at": "2026-12-30T22:00:37Z"
     },
     "daily-nihongo": {
       "id": "daily-nihongo",
@@ -33,9 +33,9 @@
       "ok": false,
       "state": "bad",
       "label": "이상",
-      "summary": "run failed run_id=run-1721c5d7-fe37-40f0-81a8-1293ed3cc6b1 status=error",
-      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/52791658091",
-      "at": "2026-12-30T16:28:19Z"
+      "summary": "run failed run_id=run-ca4aa2ff-c14d-481e-a131-c53c83434e2d status=error",
+      "url": "https://github.com/Hyungmo1234/daily-nihongo/actions/runs/52852605268",
+      "at": "2026-12-30T22:25:38Z"
     },
     "daily-house": {
       "id": "daily-house",
@@ -44,8 +44,8 @@
       "state": "bad",
       "label": "이상",
       "summary": "RuntimeError: instagram api: 190 Error validating access token: Session has expired on Saturday, 26-Dec-26 23:40:16 PST.",
-      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/52767335188",
-      "at": "2026-12-30T14:14:46Z",
+      "url": "https://github.com/Hyungmo1234/daily-house/actions/runs/52836627508",
+      "at": "2026-12-30T20:49:08Z",
       "web": {
         "ok": true,
         "code": 200
